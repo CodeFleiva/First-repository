@@ -1,2 +1,2 @@
-Hola mundo 
-Versión 1 Base
+Hola mundo estoy aprendiendo git
+Versión 2 intermedio
