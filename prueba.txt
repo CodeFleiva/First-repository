@@ -1,2 +1,2 @@
-Hola mundo estoy aprendiendo git
-Versión 2 intermedio
+Hola mundo ya domino git y github
+Versión 3 final
